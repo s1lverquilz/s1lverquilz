@@ -1,24 +1,27 @@
-<img width="2142" height="1631" alt="image" src="https://github.com/user-attachments/assets/f0289f96-ae69-4484-b429-d108d43312de" />
-𓎢𓎟𓎟𓎟𓎟𓎟𓋫𓎟𓎟𓎟𓎟𓎟𓎡
+<p align="center">
+  <img width="450" height="135" alt="image" src="https://github.com/user-attachments/assets/65903a63-f6e4-41bb-bbc1-dbac2f280418" />
+</p>
 
-<p align="center">𝓱𝓮　 ೀ　𝓼𝓱𝓮</p>
-
-<p align="center">╬═　𝟙𝟚.𝟙𝟠　†　‹ ᴍᴇᴏᴡ 𝟹　∔ ᧓</p>
-
-<p align="center">₍ᐢ..ᐢ⑅₎𓈒 w2i, ◞</p>
+<p align="center">
+  <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ce99ab76-5854-4879-957a-7bfb855d02a4" />
+</p>
 
 
-<!--
-**s1lverquilz/s1lverquilz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">$\color{#8793FF}{\textsf{(｡•̀ᴗ-)　　┈　　　she ,, any ︵ 20　✧}}$</p>
+  
 
-Here are some ideas to get you started:
+<p align="center">
+  <img width="450" height="45" alt="image" src="https://github.com/user-attachments/assets/7d463a05-0173-4dcb-a696-a894939b084c" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+<p align="center">
+  <img width="240" height="100" alt="image" src="https://github.com/user-attachments/assets/266e69af-7c47-4a2e-8b36-e01391de5268" />
+</p>
+
+
+<p align="center">
+  <img width="450" height="135" alt="image" src="https://github.com/user-attachments/assets/55ce4cb1-de02-4407-9dc8-2966c1404cc8" />
+</p>
