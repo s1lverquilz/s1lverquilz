@@ -6,14 +6,16 @@
   <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ce99ab76-5854-4879-957a-7bfb855d02a4" />
 </p>
 
-
-<p align="center">$\color{#8793FF}{\textsf{(｡•̀ᴗ-)　　┈　　　she ,, any ︵ 20　✧}}$</p>
-  
+<p align="center">$\color{#FDFCDD}{\textsf{˖ ֹ੭୧ 𝕵ay ⊹ ࣪ ⑅}}$</p>
+<p align="center">$\color{#C0EBE5}{\textsf{𓎢𓎟𓎟⋆｡˚ ☁︎ ˚｡⋆𓎟𓎟𓎡}}$</p>
 
 <p align="center">
   <img width="450" height="45" alt="image" src="https://github.com/user-attachments/assets/7d463a05-0173-4dcb-a696-a894939b084c" />
 </p>
 
+
+<p align="center">$\color{#85C3C0}{\textsf{࿐✧　18　⊹ ࣪ ˖　𓍼 ོ 𝖍eノ𝖘he    .✦ ݁˖}}$</p>
+<p align="center">$\color{#68A5B0}{\textsf{⋆˚࿔ ꒰՞. .՞𐦯  c+h, w2i, dnc ◞ ಄ }}$</p>
 
 
 
